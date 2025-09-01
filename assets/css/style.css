@@ -1,0 +1,103 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.tudo {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.header {
+  background-color: rgb(240, 56, 56);
+  text-align: center;
+  padding: 10px;
+}
+
+.footer {
+  background-color: rgb(131, 192, 213);
+  text-align: center;
+  padding: 10px;
+}
+
+.meio {
+  display: flex;
+  height: 89vh;
+}
+
+.left {
+  background-color: rgb(235, 235, 113);
+  text-align: center;
+  width: 200px;
+  padding-top: 35.5vh;
+  padding-bottom: 35.5vh;
+}
+
+.main {
+  background-color: white;
+  text-align: center;
+  width: 100%;
+  justify-content: center;
+  padding-top: 35.5vh;
+  padding-bottom: 35.5vh;
+
+}
+
+
+.right {
+  background-color: rgb(71, 172, 71);
+  text-align: center;
+  width: 200px;
+  padding-top: 35.5vh;
+  padding-bottom: 35.5vh;
+}
+
+@media screen and (max-width:768px) {
+  .main {
+    background-color: blueviolet;
+  }
+
+  .meio{
+    flex-direction: column;
+    flex: none;
+  }
+
+  .left {
+    padding: 0;
+    height: 400px;
+    width: 100%;
+  }
+
+  .main {
+    padding: 0;
+    height: 400px;
+    width: 100%;
+  }
+
+.footer {
+   padding: 0;
+   height: 400px;
+   width: 100%;
+   background-color: azure;
+}
+  
+
+.right {
+  padding: 0;
+  height: 400px;
+  width: 100%;
+}
+
+   }
+
+
+@media screen and (min-width:769px) and (max-width:1023px){
+    .main {
+    background-color: rgb(255, 0, 234);
+  }
+}
+
+   }
